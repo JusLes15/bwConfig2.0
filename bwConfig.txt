@@ -1,0 +1,4 @@
+# Configuration file for Bi Wig Electronics
+# Created By Lesego Thaba - 05 February 2026
+timeout=45
+ 
